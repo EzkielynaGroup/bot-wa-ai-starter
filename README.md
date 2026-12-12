@@ -1,5 +1,7 @@
 # bot-wa-ai-starter
 
+[![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
+
 Starter open-source untuk **chatbot AI di Telegram dan WhatsApp** dalam Bahasa Indonesia. Cocok untuk CS toko online, info layanan, atau asisten pribadi. Kodenya kecil (±400 baris Python) supaya mudah dibaca dan diubah.
 
 > English summary at the [bottom](#english).
